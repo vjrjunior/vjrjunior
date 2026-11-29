@@ -2,8 +2,8 @@
   "github": {
     "username": "vjrjunior",
     "status": "ok",
-    "as_of": "2026-11-28",
-    "checked_at": "2026-11-28",
+    "as_of": "2026-11-29",
+    "checked_at": "2026-11-29",
     "data": {
       "created_at": "2015-04-09T14:54:50Z",
       "followers": 6,
@@ -18,8 +18,8 @@
         "vjrjunior/vjrjunior": 0
       },
       "languages": {
-        "JavaScript": 791590,
-        "TypeScript": 748271,
+        "JavaScript": 951520,
+        "TypeScript": 945844,
         "SCSS": 354340,
         "CSS": 296438,
         "Python": 92377,
@@ -30,17 +30,13 @@
         "Hack": 62
       },
       "year": 2026,
-      "contributions_year": 1460,
-      "contributions_all": 3099,
-      "commits_year": 206,
-      "commits_all": 255,
+      "contributions_year": 1484,
+      "contributions_all": 3123,
+      "commits_year": 226,
+      "commits_all": 275,
       "streak_current": 7,
       "streak_longest": 19,
       "calendar": [
-        [
-          "2025-11-29",
-          1
-        ],
         [
           "2025-11-30",
           1
@@ -1495,7 +1491,11 @@
         ],
         [
           "2026-11-28",
-          21
+          45
+        ],
+        [
+          "2026-11-29",
+          0
         ]
       ],
       "repository_scope": "public owned non-fork repositories",
