@@ -2,8 +2,8 @@
   "github": {
     "username": "vjrjunior",
     "status": "ok",
-    "as_of": "2026-12-08",
-    "checked_at": "2026-12-08",
+    "as_of": "2026-12-10",
+    "checked_at": "2026-12-10",
     "data": {
       "created_at": "2015-04-09T14:54:50Z",
       "followers": 6,
@@ -30,21 +30,13 @@
         "Hack": 62
       },
       "year": 2026,
-      "contributions_year": 1657,
-      "contributions_all": 3296,
+      "contributions_year": 1663,
+      "contributions_all": 3302,
       "commits_year": 341,
       "commits_all": 390,
-      "streak_current": 8,
+      "streak_current": 1,
       "streak_longest": 19,
       "calendar": [
-        [
-          "2025-12-09",
-          7
-        ],
-        [
-          "2025-12-10",
-          1
-        ],
         [
           "2025-12-11",
           16
@@ -1495,6 +1487,14 @@
         ],
         [
           "2026-12-08",
+          0
+        ],
+        [
+          "2026-12-09",
+          6
+        ],
+        [
+          "2026-12-10",
           0
         ]
       ],
